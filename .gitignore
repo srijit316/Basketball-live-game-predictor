@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/pbp/
+data/processed/
+data/raw/event_ids.json
+.ipynb_checkpoints/
